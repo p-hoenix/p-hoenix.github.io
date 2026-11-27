@@ -1,497 +1,503 @@
 <!DOCTYPE html>
-<html class="wide" lang="en">
-  <head>
-    <!-- Site Title-->
-    <title>Phoenix-portfolio</title>
-    <meta name="format-detection" content="telephone=no">
-    <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta charset="utf-8">
-    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
-    <!-- Stylesheets-->
-    <link rel="stylesheet" type="text/css" href="//fonts.googleapis.com/css?family=Barlow:100,200,300,400,700">
-    <link rel="stylesheet" href="css/bootstrap.css">
-    <link rel="stylesheet" href="css/fonts.css">
-    <link rel="stylesheet" href="css/style.css">
-    <style>.ie-panel{display: none;background: #212121;padding: 10px 0;box-shadow: 3px 3px 5px 0 rgba(0,0,0,.3);clear: both;text-align:center;position: relative;z-index: 1;} html.ie-10 .ie-panel, html.lt-ie-10 .ie-panel {display: block;}</style>
-  </head>
-  <body>
-    <div class="ie-panel"><a href="http://windows.microsoft.com/en-US/internet-explorer/"><img src="images/ie8-panel/warning_bar_0000_us.jpg" height="42" width="820" alt="You are using an outdated browser. For a faster, safer browsing experience, upgrade for free today."></a></div>
-    <!-- Page-->
-    <div class="page bg-image novi-background">
-      <div class="preloader">
-        <div class="preloader-body">
-          <div class="cssload-container">
-            <div class="cssload-speeding-wheel"></div>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Igor Skorokhod — CAD Automation, AutoLISP &amp; Custom Software Engineer</title>
+  <meta
+    name="description"
+    content="Portfolio of Igor Skorokhod: 5+ years in AutoCAD 2D drafting, PDF-to-DWG conversion, AutoLISP automation, BOM-to-Excel tools, UnityKit CRM & ERP, and custom engineering software."
+  />
+  <meta property="og:title" content="Igor Skorokhod — CAD Automation & Custom Software Portfolio" />
+  <meta
+    property="og:description"
+    content="AutoCAD 2D Drafting, PDF-to-DWG Conversion, AutoLISP Scripts, BOM Exporters, Engineering Generators & Custom CRM/ERP Software."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://p-hoenix.github.io/" />
+  <link rel="icon" href="images/favicon.ico" type="image/x-icon" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Igor Skorokhod Home">
+        <span class="brand-mark">IS</span>
+        <span>Igor Skorokhod</span>
+      </a>
+
+      <nav class="nav-links" id="primary-nav" aria-label="Main navigation">
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#portfolio" data-i18n="nav.portfolio">Projects</a>
+        <a href="#stack" data-i18n="nav.stack">Tech Stack</a>
+        <a href="#archive" data-i18n="nav.archive">3D Archive</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switcher" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn" data-lang="ua">UA</button>
+          <button type="button" class="lang-btn" data-lang="ru">RU</button>
+          <button type="button" class="lang-btn is-active" data-lang="en">EN</button>
+        </div>
+
+        <a
+          class="btn btn-primary btn-sm header-cta"
+          href="https://www.fiverr.com/igor_skorokhod"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-i18n="cta.hireFiverr"
+        >Hire on Fiverr</a>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Toggle navigation menu"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-eyebrow" data-i18n="hero.eyebrow">
+            CAD Automation Engineer &amp; Software Developer · 5+ Years Experience
+          </p>
+          <h1 class="hero-title" data-i18n="hero.title">
+            Precision AutoCAD Drafting, AutoLISP Automation &amp; Custom Engineering Software
+          </h1>
+          <p class="hero-lead" data-i18n="hero.lead">
+            I help engineering teams and businesses turn PDFs and sketches into clean DWG/DXF drawings, automate repetitive AutoCAD workflows and BOM-to-Excel exports, and build reliable custom tools, generators, and CRM/ERP platforms.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#portfolio" data-i18n="hero.btnProjects">View Projects</a>
+            <a
+              class="btn btn-secondary"
+              href="https://www.fiverr.com/igor_skorokhod"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="cta.hireFiverr"
+            >Hire on Fiverr</a>
+            <a
+              class="btn btn-ghost"
+              href="http://www.fiverr.com/s/1EKmBVe"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-i18n="hero.btnGig"
+            >Featured Fiverr Gig &rarr;</a>
           </div>
-          <p>Loading...</p>
+
+          <div class="hero-quick-links">
+            <a href="https://github.com/p-hoenix" target="_blank" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.03 11.03 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+              </svg>
+              <span>github.com/p-hoenix</span>
+            </a>
+            <a href="https://t.me/Black_phoenix_1" target="_blank" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/>
+              </svg>
+              <span>t.me/Black_phoenix_1</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="spec-panel" aria-label="Technical profile summary">
+          <div class="spec-panel-header">
+            <span data-i18n="spec.title">ENGINEER PROFILE</span>
+            <span class="spec-status" data-i18n="spec.status">AVAILABLE</span>
+          </div>
+          <dl class="spec-list">
+            <div class="spec-row">
+              <dt data-i18n="spec.expLabel">CAD Experience</dt>
+              <dd data-i18n="spec.expValue">5+ Years</dd>
+            </div>
+            <div class="spec-row">
+              <dt data-i18n="spec.coreLabel">Primary CAD</dt>
+              <dd>AutoCAD · AutoLISP · DXF/DWG</dd>
+            </div>
+            <div class="spec-row">
+              <dt data-i18n="spec.devLabel">Software Stack</dt>
+              <dd>Python · C# · PHP · JS</dd>
+            </div>
+            <div class="spec-row">
+              <dt data-i18n="spec.deliverLabel">Deliverables</dt>
+              <dd data-i18n="spec.deliverValue">DWG, DXF, LSP, Excel, Web Apps</dd>
+            </div>
+            <div class="spec-row">
+              <dt data-i18n="spec.langLabel">Communication</dt>
+              <dd>EN / UA / RU</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section section-alt" id="services">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker" data-i18n="services.kicker">01 / SERVICES</p>
+            <h2 class="section-title" data-i18n="services.title">How I Can Help Your Project</h2>
+            <p class="section-subtitle" data-i18n="services.subtitle">
+              Clean technical deliverables built for production accuracy, speed, and zero manual rework.
+            </p>
+          </div>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <span class="service-index">01 // CAD DRAFTING</span>
+            <h3 data-i18n="services.s1.title">AutoCAD 2D Drafting &amp; PDF-to-DWG Conversion</h3>
+            <p data-i18n="services.s1.desc">
+              Accurate redrawing of scanned plans, PDFs, and hand sketches into layered, scaled, production-ready DWG/DXF files.
+            </p>
+            <ul class="service-bullets">
+              <li data-i18n="services.s1.b1">Clean layer standards, blocks &amp; annotations</li>
+              <li data-i18n="services.s1.b2">Exact 1:1 scaling and print-ready layouts (A4–A1)</li>
+              <li data-i18n="services.s1.b3">Fast turnaround for revisions &amp; batch conversions</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <span class="service-index">02 // AUTOMATION</span>
+            <h3 data-i18n="services.s2.title">AutoLISP &amp; CAD Automation</h3>
+            <p data-i18n="services.s2.desc">
+              Custom AutoLISP / Visual LISP scripts and DCL dialogs that turn hours of repetitive drafting and counting into a single command.
+            </p>
+            <ul class="service-bullets">
+              <li data-i18n="services.s2.b1">Automated BOM &amp; quantity takeoff directly to Excel</li>
+              <li data-i18n="services.s2.b2">Parametric drawing &amp; cross-section generators</li>
+              <li data-i18n="services.s2.b3">Batch file processing, renaming &amp; QA scripts</li>
+            </ul>
+          </article>
+
+          <article class="service-card">
+            <span class="service-index">03 // SOFTWARE &amp; WEB</span>
+            <h3 data-i18n="services.s3.title">Custom Tools, Generators &amp; CRM/ERP</h3>
+            <p data-i18n="services.s3.desc">
+              Tailored desktop utilities, browser-based DXF/PDF engineering generators, and full-featured CRM/ERP platforms for business operations.
+            </p>
+            <ul class="service-bullets">
+              <li data-i18n="services.s3.b1">Web-based engineering calculators &amp; DXF exporters</li>
+              <li data-i18n="services.s3.b2">CRM/ERP systems with RBAC, pipelines &amp; analytics</li>
+              <li data-i18n="services.s3.b3">Python, C#, PowerShell &amp; HTML/JS automation tools</li>
+            </ul>
+          </article>
         </div>
       </div>
-      <!-- Page Header-->
-      <header class="section page-header">
-        <div class="container">
-          <div class="row justify-content-between align-items-end row-30">
-            <div class="col-12 col-md-6"><a class="brand-logo" href="./"><img src="images/logo-default-346x62.png" alt="" width="346" height="62"/></a></div>
-            <div class="col-12 col-md-6 col-xl-4">
-              <div class="head-title">
-                <p>I am a professional specializing <br class="d-none d-md-inline-block">in 3D modeling and Visualization.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </header>
-      <section class="section section-xs">
-        <div class="container">
-          <!-- Bootstrap tabs-->
-          <div class="tabs-custom tabs-horizontal tabs-corporate" id="tabs-1">
-            <!-- Nav tabs-->
-            <ul class="nav nav-tabs">
-              <li class="nav-item" role="presentation"><a class="nav-link active" href="#tabs-1-1" data-toggle="tab"><span class="nav-link-main">gallery</span></a></li>
-              <li class="nav-item" role="presentation"><a class="nav-link" href="#tabs-1-2" data-toggle="tab"><span class="nav-link-main">about me</span></a></li>
-              <li class="nav-item" role="presentation"><a class="nav-link" href="#tabs-1-3" data-toggle="tab"><span class="nav-link-main">services</span></a></li>
-              <li class="nav-item" role="presentation"><a class="nav-link" href="#tabs-1-4" data-toggle="tab"><span class="nav-link-main">contacts</span></a></li>
-            </ul>
-            <!-- Tab panes-->
-            <div class="tab-content">
-              <div class="tab-pane fade show active" id="tabs-1-1">
-                <div class="tabs-custom tabs-horizontal tabs-gallery hide-on-modal" id="tabs-galery">
-                  <!-- Nav tabs-->
-                  <ul class="nav nav-tabs">
-                    <li class="nav-item" role="presentation"><a class="nav-link" href="#tabs-gallery-1" data-toggle="tab"><img src="images/gallery-01-180x180.jpg" alt="" width="180" height="180"/><span>Visualization</span></a></li>
-                    <li class="nav-item" role="presentation"><a class="nav-link" href="#tabs-gallery-2" data-toggle="tab"><img src="images/gallery-02-180x180.jpg" alt="" width="180" height="180"/><span>Practice</span></a></li>
-                    <li class="nav-item" role="presentation"><a class="nav-link" href="#tabs-gallery-3" data-toggle="tab"><img src="images/gallery-03-180x180.jpg" alt="" width="180" height="180"/><span>Isometric</span></a></li>
-                    <li class="nav-item" role="presentation"><a class="nav-link" href="#tabs-gallery-4" data-toggle="tab"><img src="images/gallery-04-180x180.jpg" alt="" width="180" height="180"/><span>Hard Surface</span></a></li>
-                    <li class="nav-item" role="presentation"><a class="nav-link" href="#tabs-gallery-5" data-toggle="tab"><img src="images/gallery-05-180x180.jpg" alt="" width="180" height="180"/><span>SKETCHFAB</span></a></li>
-                  </ul>
-                  <!-- visualization-->
-                  <div class="tab-content">
-                    <div class="tab-pane fade" id="tabs-gallery-1">
-                      <div class="gallery-wrap">
-                        <div class="gallery-wrap-inner">
-                          <h4>Visualization</h4>
-                          <div class="dots-custom-lifestyle"></div><a class="back-to-gallery button-link button-link-icon" href="#"><span class="novi-icon icon icon-primary fa fa-angle-left"></span><span>back to gallery</span></a>
-                        </div>
-                        <div class="gallery-wrap-inner">
-                          <!-- Owl Carousel-->
-                          <div class="owl-carousel owl-gallery" data-items="1" data-dots="true" data-nav="false" data-stage-padding="0" data-loop="false" data-margin="0" data-mouse-drag="false" data-lightgallery="group" data-pagination-class=".dots-custom-lifestyle"><a class="gallery-item" href="images/Visualization/gallery-Visualization-01-970x524.jpg" data-lightgallery="item">
-                              <figure><img src="images/Visualization/gallery-Visualization-01-970x524.jpg" alt="" width="970" height="524"/>
-                              </figure>
-                              <div class="caption"><span class="icon novi-icon fa-expand"></span></div></a><a class="gallery-item" href="images/Visualization/gallery-Visualization-02-970x524.jpg" data-lightgallery="item">
-                              <figure><img src="images/Visualization/gallery-Visualization-02-970x524.jpg" alt="" width="970" height="524"/>
-                              </figure>
-                              <div class="caption"><span class="icon novi-icon fa-expand"></span></div></a><a class="gallery-item" href="images/Visualization/gallery-Visualization-03-970x524.jpg" data-lightgallery="item">
-                              <figure><img src="images/Visualization/gallery-Visualization-03-970x524.jpg" alt="" width="970" height="524"/>
-                              </figure>
-                              <div class="caption"><span class="icon novi-icon fa-expand"></span></div></a><a class="gallery-item" href="images/Visualization/gallery-Visualization-04-970x524.jpg" data-lightgallery="item">
-                              <figure><img src="images/Visualization/gallery-Visualization-04-970x524.jpg" alt="" width="970" height="524"/>
-                              </figure>
-                              <div class="caption"><span class="icon novi-icon fa-expand"></span></div></a><a class="gallery-item" href="images/Visualization/gallery-Visualization-05-970x524.jpg" data-lightgallery="item">
-                              <figure><img src="images/Visualization/gallery-Visualization-05-970x524.jpg" alt="" width="970" height="524"/>
-                              </figure>
-                              <div class="caption"><span class="icon novi-icon fa-expand"></span></div></a><a class="gallery-item" href="images/Visualization/gallery-Visualization-06-970x524.jpg" data-lightgallery="item">
-                              <figure><img src="images/Visualization/gallery-Visualization-06-970x524.jpg" alt="" width="970" height="524"/>
-                              </figure>
-                              <div class="caption"><span class="icon novi-icon fa-expand"></span></div></a><a class="gallery-item" href="images/Visualization/gallery-Visualization-07-970x524.jpg" data-lightgallery="item">
-                              <figure><img src="images/Visualization/gallery-Visualization-07-970x524.jpg" alt="" width="970" height="524"/>
-                              </figure>
-                              <div class="caption"><span class="icon novi-icon fa-expand"></span></div></a><a class="gallery-item" href="images/Visualization/gallery-Visualization-08-970x524.jpg" data-lightgallery="item">
-                              <figure><img src="images/Visualization/gallery-Visualization-08-970x524.jpg" alt="" width="970" height="524"/>
-                              </figure>
-                              <div class="caption"><span class="icon novi-icon fa-expand"></span></div></a><a class="gallery-item" href="images/Visualization/gallery-Visualization-09-970x524.jpg" data-lightgallery="item">
-                              <figure><img src="images/Visualization/gallery-Visualization-09-970x524.jpg" alt="" width="970" height="524"/>
-                              </figure>
-                              <div class="caption"><span class="icon novi-icon fa-expand"></span></div></a>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <!--Practice-->
-                    <div class="tab-pane fade" id="tabs-gallery-2">
-                      <div class="gallery-wrap">
-                        <div class="gallery-wrap-inner">
-                          <h4>PRACTICE</h4>
-                          <div class="dots-custom-portrait"></div><a class="back-to-gallery button-link button-link-icon" href="#"><span class="novi-icon icon icon-primary fa fa-angle-left"></span><span>back to gallery</span></a>
-                        </div>
-                        <div class="gallery-wrap-inner">
-                          <!-- Owl Carousel-->
-                            <div class="owl-carousel owl-gallery" data-items="1" data-dots="true" data-nav="false" data-stage-padding="0" data-loop="false" data-margin="0" data-mouse-drag="false" data-lightgallery="group" data-pagination-class=".dots-custom-portrait"><video controls poster="images/Practice/0001-0180_1.mp4" preload="none">
-                                <source src="images/Practice/0001-0180_1.mp4" type="video/mp4">
-                              <figure><img src="images/Practice/gallery-city-01-970x524.jpg" alt="" width="970" height="524"/>
-                              </figure>
-                              <div class="caption"><span class="icon novi-icon fa-expand"></span></div></video><a class="gallery-item" href="iimages/Practice/gallery-city-02-970x524.jpg" data-lightgallery="item">
-                              <figure><img src="images/Practice/gallery-city-02-970x524.jpg" alt="" width="970" height="524"/>
-                              </figure>
-                              <div class="caption"><span class="icon novi-icon fa-expand"></span></div></a><a class="gallery-item" href="images/Practice/gallery-city-03-970x524.jpg" data-lightgallery="item">
-                              <figure><img src="images/Practice/gallery-city-03-970x524.jpg" alt="" width="970" height="524"/>
-                              </figure>
-                              <div class="caption"><span class="icon novi-icon fa-expand"></span></div></a><a class="gallery-item" href="iimages/Practice/gallery-city-04-970x524.jpg" data-lightgallery="item">
-                              <figure><img src="images/Practice/gallery-city-04-970x524.jpg" alt="" width="970" height="524"/>
-                              </figure>
-                              <div class="caption"><span class="icon novi-icon fa-expand"></span></div></a><a class="gallery-item" href="images/Practice/gallery-city-05-970x524.jpg" data-lightgallery="item">
-                              <figure><img src="images/Practice/gallery-city-05-970x524.jpg" alt="" width="970" height="524"/>
-                              </figure>
-                              <div class="caption"><span class="icon novi-icon fa-expand"></span></div></a><a class="gallery-item" href="images/Practice/gallery-city-06-970x524.jpg" data-lightgallery="item">
-                              <figure><img src="images/Practice/gallery-city-06-970x524.jpg" alt="" width="970" height="524"/>
-                              </figure>
-                              <div class="caption"><span class="icon novi-icon fa-expand"></span></div></a><a class="gallery-item" href="images/Practice/gallery-city-07-970x524.jpg" data-lightgallery="item">
-                              <figure><img src="images/Practice/gallery-city-07-970x524.jpg" alt="" width="970" height="524"/>
-                              </figure>
-                              <div class="caption"><span class="icon novi-icon fa-expand"></span></div></a><a class="gallery-item" href="images/Practice/gallery-city-08-970x524.jpg" data-lightgallery="item">
-                              <figure><img src="images/Practice/gallery-city-08-970x524.jpg" alt="" width="970" height="524"/>
-                              </figure>
-                              <div class="caption"><span class="icon novi-icon fa-expand"></span></div></a>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <!--ISOMETRIC-->
-                    <div class="tab-pane fade" id="tabs-gallery-3">
-                      <div class="gallery-wrap">
-                        <div class="gallery-wrap-inner">
-                          <h4>ISOMETRIC</h4>
-                          <div class="dots-custom-fashion"></div><a class="back-to-gallery button-link button-link-icon" href="#"><span class="novi-icon icon icon-primary fa fa-angle-left"></span><span>back to gallery</span></a>
-                        </div>
-                        <div class="gallery-wrap-inner">
-                          <!-- Owl Carousel-->
-                          <div class="owl-carousel owl-gallery" data-items="1" data-dots="true" data-nav="false" data-stage-padding="0" data-loop="false" data-margin="0" data-mouse-drag="false" data-lightgallery="group" data-pagination-class=".dots-custom-fashion"><a class="gallery-item" href="images/isometric/gallery-fashion-01-970x524.jpg" data-lightgallery="item">
-                              <figure><img src="images/isometric/gallery-fashion-01-970x524.jpg" alt="" width="970" height="524"/>
-                              </figure>
-                              <div class="caption"><span class="icon novi-icon fa-expand"></span></div></a><a class="gallery-item" href="images/isometric/gallery-fashion-02-970x524.jpg" data-lightgallery="item">
-                              <figure><img src="images/isometric/gallery-fashion-02-970x524.jpg" alt="" width="970" height="524"/>
-                              </figure>
-                              <div class="caption"><span class="icon novi-icon fa-expand"></span></div></a><a class="gallery-item" href="images/isometric/gallery-fashion-03-970x524.jpg" data-lightgallery="item">
-                              <figure><img src="images/isometric/gallery-fashion-03-970x524.jpg" alt="" width="970" height="524"/>
-                              </figure>
-                              <div class="caption"><span class="icon novi-icon fa-expand"></span></div></a><a class="gallery-item" href="images/isometric/gallery-fashion-04-970x524.jpg" data-lightgallery="item">
-                              <figure><img src="images/isometric/gallery-fashion-04-970x524.jpg" alt="" width="970" height="524"/>
-                              </figure>
-                              <div class="caption"><span class="icon novi-icon fa-expand"></span></div></a><a class="gallery-item" href="images/isometric/gallery-fashion-05-970x524.jpg" data-lightgallery="item">
-                              <figure><img src="images/isometric/gallery-fashion-05-970x524.jpg" alt="" width="970" height="524"/>
-                              </figure>
-                              <div class="caption"><span class="icon novi-icon fa-expand"></span></div></a><a class="gallery-item" href="images/isometric/gallery-fashion-06-970x524.jpg" data-lightgallery="item">
-                              <figure><img src="images/isometric/gallery-fashion-06-970x524.jpg" alt="" width="970" height="524"/>
-                              </figure>
-                              <div class="caption"><span class="icon novi-icon fa-expand"></span></div></a><a class="gallery-item" href="images/isometric/gallery-fashion-07-970x524.jpg" data-lightgallery="item">
-                              <figure><img src="images/isometric/gallery-fashion-07-970x524.jpg" alt="" width="970" height="524"/>
-                              </figure>
-                              <div class="caption"><span class="icon novi-icon fa-expand"></span></div></a><a class="gallery-item" href="images/isometric/gallery-fashion-08-970x524.jpg" data-lightgallery="item">
-                              <figure><img src="images/isometric/gallery-fashion-08-970x524.jpg" alt="" width="970" height="524"/>
-                              </figure>
-                              <div class="caption"><span class="icon novi-icon fa-expand"></span></div></a>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <!--Hard Surface-->
-                    <div class="tab-pane fade" id="tabs-gallery-4">
-                      <div class="gallery-wrap">
-                        <div class="gallery-wrap-inner">
-                          <h4>Hard Surface</h4>
-                          <div class="dots-custom-nature"></div><a class="back-to-gallery button-link button-link-icon" href="#"><span class="novi-icon icon icon-primary fa fa-angle-left"></span><span>back to gallery</span></a>
-                        </div>
-                        <div class="gallery-wrap-inner">
-                          <!-- Owl Carousel-->
-                          <div class="owl-carousel owl-gallery" data-items="1" data-dots="true" data-nav="false" data-stage-padding="0" data-loop="false" data-margin="0" data-mouse-drag="false" data-lightgallery="group" data-pagination-class=".dots-custom-nature"><a class="gallery-item" href="images/HS/gallery-nature-01-970x524.jpg" data-lightgallery="item">
-                              <figure><img src="images/HS/gallery-nature-01-970x524.jpg" alt="" width="970" height="524"/>
-                              </figure>
-                              <div class="caption"><span class="icon novi-icon fa-expand"></span></div></a><a class="gallery-item" href="images/HS/gallery-nature-02-970x524.jpg" data-lightgallery="item">
-                              <figure><img src="images/HS/gallery-nature-03-970x524.jpg" alt="" width="970" height="524"/>
-                              </figure>
-                              <div class="caption"><span class="icon novi-icon fa-expand"></span></div></a><a class="gallery-item" href="images/HS/gallery-nature-03-970x524.jpg" data-lightgallery="item">
-                              <figure><img src="images/HS/gallery-nature-03-970x524.jpg" alt="" width="970" height="524"/>
-                              </figure>
-                              <div class="caption"><span class="icon novi-icon fa-expand"></span></div></a><a class="gallery-item" href="images/HS/gallery-nature-04-970x524.jpg" data-lightgallery="item">
-                              <figure><img src="images/HS/gallery-nature-04-970x524.jpg" alt="" width="970" height="524"/>
-                              </figure>
-                              <div class="caption"><span class="icon novi-icon fa-expand"></span></div></a><a class="gallery-item" href="images/HS/gallery-nature-05-970x524.jpg" data-lightgallery="item">
-                              <figure><img src="images/HS/gallery-nature-05-970x524.jpg" alt="" width="970" height="524"/>
-                              </figure>
-                              <div class="caption"><span class="icon novi-icon fa-expand"></span></div></a><a class="gallery-item" href="images/HS/gallery-nature-06-970x524.jpg" data-lightgallery="item">
-                              <figure><img src="images/HS/gallery-nature-06-970x524.jpg" alt="" width="970" height="524"/>
-                              </figure>
-                              <div class="caption"><span class="icon novi-icon fa-expand"></span></div></a><a class="gallery-item" href="images/HS/gallery-nature-07-970x524.jpg" data-lightgallery="item">
-                              <figure><img src="images/HS/gallery-nature-07-970x524.jpg" alt="" width="970" height="524"/>
-                              </figure>
-                              <div class="caption"><span class="icon novi-icon fa-expand"></span></div></a><a class="gallery-item" href="images/HS/gallery-nature-08-970x524.jpg" data-lightgallery="item">
-                              <figure><img src="images/HS/gallery-nature-08-970x524.jpg" alt="" width="970" height="524"/>
-                              </figure>
-                              <div class="caption"><span class="icon novi-icon fa-expand"></span></div></a><a class="gallery-item" href="images/HS/gallery-nature-09-970x524.jpg" data-lightgallery="item">
-                              <figure><img src="images/HS/gallery-nature-09-970x524.jpg" alt="" width="970" height="524"/>
-                              </figure>
-                              <div class="caption"><span class="icon novi-icon fa-expand"></span></div></a><a class="gallery-item" href="images/HS/gallery-nature-10-970x524.jpg" data-lightgallery="item">
-                              <figure><img src="images/HS/gallery-nature-10-970x524.jpg" alt="" width="970" height="524"/>
-                              </figure>
-                              <div class="caption"><span class="icon novi-icon fa-expand"></span></div></a><a class="gallery-item" href="images/HS/gallery-nature-11-970x524.jpg" data-lightgallery="item">
-                              <figure><img src="images/HS/gallery-nature-11-970x524.jpg" alt="" width="970" height="524"/>
-                              </figure>
-                              <div class="caption"><span class="icon novi-icon fa-expand"></span></div></a>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                    <!--scatxhfab-->
-                    <div class="tab-pane fade" id="tabs-gallery-5">
-                      <div class="gallery-wrap">
-                        <div class="gallery-wrap-inner">
-                          <h4>Sketchfab</h4>
-                          <div class="dots-custom-city"></div><a class="back-to-gallery button-link button-link-icon" href="#"><span class="novi-icon icon icon-primary fa fa-angle-left"></span><span>back to gallery</span></a>
-                        </div>
-                        <div class="gallery-wrap-inner">
-                          <!-- Owl Carousel-->
-                          <div class="owl-carousel owl-gallery" data-items="1" data-dots="true" data-nav="false" data-stage-padding="0" data-loop="false" data-margin="0" data-mouse-drag="false" data-lightgallery="group" data-pagination-class=".dots-custom-city">
-                              <iframe width="970" height="524" title="Lamborghini Aventador SVJ - SC20 CARBON EDITION" frameborder="0" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src="https://sketchfab.com/models/7c2ec7bcd5a94dc8a482b6a5773b5260/embed" data-lightgallery="item"> </iframe>
-                              <div class="sketchfab-embed-wrapper"> <iframe width="970" height="524" title="Bedroom" frameborder="0" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src="https://sketchfab.com/models/3f99005c08fd4fbdbde571b61b0899cd/embed"> </iframe></div>
-                              <div class="sketchfab-embed-wrapper"> <iframe width="970" height="524" title="Upholstered Bed" frameborder="0" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src="https://sketchfab.com/models/ae5e1a7c8b6b4cc3888acf28598bc894/embed"> </iframe></div>
-                              <div class="sketchfab-embed-wrapper"> <iframe width="970" height="524" title="Sofa, couch" frameborder="0" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src="https://sketchfab.com/models/2d32f5967ea84b5dbc6a40396ff3c062/embed"> </iframe></div>
-                              <div class="sketchfab-embed-wrapper"> <iframe width="970" height="524" title="Sofa" frameborder="0" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src="https://sketchfab.com/models/5e34a6d7256141afb2697884646e1f15/embed"> </iframe></div>
-                              <div class="sketchfab-embed-wrapper"> <iframe width="970" height="524" title="Angled computer desk" frameborder="0" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src="https://sketchfab.com/models/44c309c1ac9f4caf8c83ff31ff419786/embed"> </iframe></div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="tab-pane fade" id="tabs-1-2">
-                <div class="content-box hide-on-modal">
-                  <div class="content-box-inner">
-                    <div class="row align-items-center row-30 row-md-30">
-                      <div class="col-12 col-md-6 col-lg-7">
-                        <figure><img src="images/about-01-504x369.png" alt="" width="504" height="369"/>
-                        </figure>
-                      </div>
-                      <div class="col-12 col-md-6 col-lg-5">
-                        <h3>Who I Am</h3>
-                        <p class="subtitle">My name is Igor, I am 27 years old, and I am engaged in 3D modeling.</p>
-                        <p>My skills in this area allow me to create impressive and realistic 3D objects and scenes. In addition, I also have experience in website development, including the use of HTML, CSS and the WordPress platform. My creativity and ability to incorporate 3D elements into web design allow me to create impressive and innovative websites. I am always ready for new projects and challenges in the world of 3D design and web development.</p><a class="button button-primary button-icon button-icon-left" href="#" data-toggle="modal" data-target="#modal-about-us"><span>More</span><span class="novi-icon icon fa-angle-right"></span></a>
-                      </div>
-                    </div>
-                  </div><a class="close-content-box" href="#">x</a>
-                </div>
-                <div class="modal slideUp" id="modal-about-us" tabindex="-1" role="dialog" aria-hidden="true">
-                  <div class="modal-dialog" role="document">
-                    <div class="modal-content">
-                      <div class="content-box">
-                        <div class="content-box-inner">
-                          <div class="row">
-                            <div class="col-12">
-                              <h3>A Few Words About Me</h3>
-                              <p>Dastqui dolorem ipsumquia dolsitmet conse tequam eius. Asmodi tempora incid. Dent ut labore t dolore magnam. Naliquam quae. Rat voleneni ullam corporis suscipit labasic ut aliquidea commodi consequatur. Aquis autem vel eum iure reprehenderit, muytasas dresasaser. Esse, quam nihil molestiae consequatur, vel illum. Dastqui dolorem ipsumquia dolsitmet conse tequam eius. Asmodi tempora incid. Dent ut labore t dolore magnam. Naliquam quae.</p>
-                              <p>Rat voleneni ullam corporis suscipit labasic ut aliquidea commodi consequatur. Aquis autem vel eum iure reprehenderit. Asas dresasaser. Esse, quam nihil molestiae consequatur, vel illum. Dastqui dolorem ipsumquia dolsitmet conse tequam eius. Asmodi tempora incid. Dent ut labore t dolore magnam. Naliquam quae. Rat voleneni ullam corporis suscipit labasic ut aliquidea commodi consequatur. Aquis autem vel eum iure reprehenderit, muytasas dresasaser. Esse, quam nihil molestiae consequatur, vel illum. Dastqui dolorem ipsumquia dolsitmet conse tequam eius. Asmodi tempo. Asas dresasaser. Esse, quam nihil molestiae consequatur, vel illum. Dastqui dolorem ipsumquia dolsitmet conse tequam eius. Asmodi tempora incid. Dent ut labore t dolore magnam. Naliquam quae. Rat voleneni ullam corporis suscipit labasic ut aliquidea</p>
-                            </div>
-                          </div>
-                        </div><a class="close-modal-content-box" href="#" data-dismiss="modal">x</a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="tab-pane fade" id="tabs-1-3">
-                <div class="content-box hide-on-modal">
-                  <div class="content-box-inner row-30">
-                    <h3>Services Overview</h3>
-                    <div class="row align-items-center row-30">
-                      <div class="col-12 col-md-6">
-                        <div class="unit service-box">
-                          <div class="unit-left"><span class="novi-icon icon icon-lg fa-clock-o"></span></div>
-                          <div class="unit-body"><a class="subtitle" href="#" data-toggle="modal" data-target="#modal-service-1">bermodi tempora incidunt ut labore et dolore magna maliquam</a>
-                            <p>Dastqui dolorem ipsumquia dolsitmet conse tequam eius. Asmodi tempora incid. Dent ut labore et dolore magnam. Naliquam quae.</p>
-                          </div>
-                        </div>
-                      </div>
-                      <div class="col-12 col-md-6">
-                        <div class="unit service-box">
-                          <div class="unit-left"><span class="novi-icon icon icon-lg fa-cloud"></span></div>
-                          <div class="unit-body"><a class="subtitle" href="#" data-toggle="modal" data-target="#modal-service-2">cidunt ut labore t dolore magna maliqua mquaerat voleneni.</a>
-                            <p>Dastqui dolorem ipsumquia dolsitmet conse tequam eius. Asmodi tempora incid. Dent ut labore et dolore magnam. Naliquam quae.</p>
-                          </div>
-                        </div>
-                      </div>
-                      <div class="col-12 col-md-6">
-                        <div class="unit service-box">
-                          <div class="unit-left"><span class="novi-icon icon icon-lg fa-bell"></span></div>
-                          <div class="unit-body"><a class="subtitle" href="#" data-toggle="modal" data-target="#modal-service-3">empora incidunt ut labore et dolore magna maliquam lroep oirta.</a>
-                            <p>Dastqui dolorem ipsumquia dolsitmet conse tequam eius. Asmodi tempora incid. Dent ut labore et dolore magnam. Naliquam quae.</p>
-                          </div>
-                        </div>
-                      </div>
-                      <div class="col-12 col-md-6">
-                        <div class="unit service-box">
-                          <div class="unit-left"><span class="novi-icon icon icon-lg fa-image"></span></div>
-                          <div class="unit-body"><a class="subtitle" href="#" data-toggle="modal" data-target="#modal-service-4">dunt ut labore et dolore magna aliquam lroep oirta lreo prota.</a>
-                            <p>Dastqui dolorem ipsumquia dolsitmet conse tequam eius. Asmodi tempora incid. Dent ut labore et dolore magnam. Naliquam quae.</p>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div><a class="close-content-box" href="#">x</a>
-                </div>
-                <div class="modal slideUp" id="modal-service-1" tabindex="-1" role="dialog" aria-hidden="true">
-                  <div class="modal-dialog" role="document">
-                    <div class="modal-content">
-                      <div class="content-box">
-                        <div class="content-box-inner">
-                          <div class="row">
-                            <div class="col-12">
-                              <h3>bermodi tempora incidunt ut labore et dolore magna maliquam</h3>
-                              <p>Dastqui dolorem ipsumquia dolsitmet conse tequam eius. Asmodi tempora incid. Dent ut labore t dolore magnam. Naliquam quae. Rat voleneni ullam corporis suscipit labasic ut aliquidea commodi consequatur. Aquis autem vel eum iure reprehenderit, muytasas dresasaser. Esse, quam nihil molestiae consequatur, vel illum. Dastqui dolorem ipsumquia dolsitmet conse tequam eius. Asmodi tempora incid. Dent ut labore t dolore magnam. Naliquam quae.</p>
-                              <p>Rat voleneni ullam corporis suscipit labasic ut aliquidea commodi consequatur. Aquis autem vel eum iure reprehenderit. Asas dresasaser. Esse, quam nihil molestiae consequatur, vel illum. Dastqui dolorem ipsumquia dolsitmet conse tequam eius. Asmodi tempora incid. Dent ut labore t dolore magnam. Naliquam quae. Rat voleneni ullam corporis suscipit labasic ut aliquidea commodi consequatur. Aquis autem vel eum iure reprehenderit, muytasas dresasaser. Esse, quam nihil molestiae consequatur, vel illum. Dastqui dolorem ipsumquia dolsitmet conse tequam eius. Asmodi tempo. Asas dresasaser. Esse, quam nihil molestiae consequatur, vel illum. Dastqui dolorem ipsumquia dolsitmet conse tequam eius. Asmodi tempora incid. Dent ut labore t dolore magnam. Naliquam quae. Rat voleneni ullam corporis suscipit labasic ut aliquidea</p>
-                            </div>
-                          </div>
-                        </div><a class="close-modal-content-box" href="#" data-dismiss="modal">x</a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="modal slideUp" id="modal-service-2" tabindex="-1" role="dialog" aria-hidden="true">
-                  <div class="modal-dialog" role="document">
-                    <div class="modal-content">
-                      <div class="content-box">
-                        <div class="content-box-inner">
-                          <div class="row">
-                            <div class="col-12">
-                              <h3>cidunt ut labore t dolore magna maliqua mquaerat voleneni.</h3>
-                              <p>Dastqui dolorem ipsumquia dolsitmet conse tequam eius. Asmodi tempora incid. Dent ut labore t dolore magnam. Naliquam quae. Rat voleneni ullam corporis suscipit labasic ut aliquidea commodi consequatur. Aquis autem vel eum iure reprehenderit, muytasas dresasaser. Esse, quam nihil molestiae consequatur, vel illum. Dastqui dolorem ipsumquia dolsitmet conse tequam eius. Asmodi tempora incid. Dent ut labore t dolore magnam. Naliquam quae.</p>
-                              <p>Rat voleneni ullam corporis suscipit labasic ut aliquidea commodi consequatur. Aquis autem vel eum iure reprehenderit. Asas dresasaser. Esse, quam nihil molestiae consequatur, vel illum. Dastqui dolorem ipsumquia dolsitmet conse tequam eius. Asmodi tempora incid. Dent ut labore t dolore magnam. Naliquam quae. Rat voleneni ullam corporis suscipit labasic ut aliquidea commodi consequatur. Aquis autem vel eum iure reprehenderit, muytasas dresasaser. Esse, quam nihil molestiae consequatur, vel illum. Dastqui dolorem ipsumquia dolsitmet conse tequam eius. Asmodi tempo. Asas dresasaser. Esse, quam nihil molestiae consequatur, vel illum. Dastqui dolorem ipsumquia dolsitmet conse tequam eius. Asmodi tempora incid. Dent ut labore t dolore magnam. Naliquam quae. Rat voleneni ullam corporis suscipit labasic ut aliquidea</p>
-                            </div>
-                          </div>
-                        </div><a class="close-modal-content-box" href="#" data-dismiss="modal">x</a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="modal slideUp" id="modal-service-3" tabindex="-1" role="dialog" aria-hidden="true">
-                  <div class="modal-dialog" role="document">
-                    <div class="modal-content">
-                      <div class="content-box">
-                        <div class="content-box-inner">
-                          <div class="row">
-                            <div class="col-12">
-                              <h3>empora incidunt ut labore et dolore magna maliquam lroep oirta.</h3>
-                              <p>Dastqui dolorem ipsumquia dolsitmet conse tequam eius. Asmodi tempora incid. Dent ut labore t dolore magnam. Naliquam quae. Rat voleneni ullam corporis suscipit labasic ut aliquidea commodi consequatur. Aquis autem vel eum iure reprehenderit, muytasas dresasaser. Esse, quam nihil molestiae consequatur, vel illum. Dastqui dolorem ipsumquia dolsitmet conse tequam eius. Asmodi tempora incid. Dent ut labore t dolore magnam. Naliquam quae.</p>
-                              <p>Rat voleneni ullam corporis suscipit labasic ut aliquidea commodi consequatur. Aquis autem vel eum iure reprehenderit. Asas dresasaser. Esse, quam nihil molestiae consequatur, vel illum. Dastqui dolorem ipsumquia dolsitmet conse tequam eius. Asmodi tempora incid. Dent ut labore t dolore magnam. Naliquam quae. Rat voleneni ullam corporis suscipit labasic ut aliquidea commodi consequatur. Aquis autem vel eum iure reprehenderit, muytasas dresasaser. Esse, quam nihil molestiae consequatur, vel illum. Dastqui dolorem ipsumquia dolsitmet conse tequam eius. Asmodi tempo. Asas dresasaser. Esse, quam nihil molestiae consequatur, vel illum. Dastqui dolorem ipsumquia dolsitmet conse tequam eius. Asmodi tempora incid. Dent ut labore t dolore magnam. Naliquam quae. Rat voleneni ullam corporis suscipit labasic ut aliquidea</p>
-                            </div>
-                          </div>
-                        </div><a class="close-modal-content-box" href="#" data-dismiss="modal">x</a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="modal slideUp" id="modal-service-4" tabindex="-1" role="dialog" aria-hidden="true">
-                  <div class="modal-dialog" role="document">
-                    <div class="modal-content">
-                      <div class="content-box">
-                        <div class="content-box-inner">
-                          <div class="row">
-                            <div class="col-12">
-                              <h3>dunt ut labore et dolore magna aliquam lroep oirta lreo prota.</h3>
-                              <p>Dastqui dolorem ipsumquia dolsitmet conse tequam eius. Asmodi tempora incid. Dent ut labore t dolore magnam. Naliquam quae. Rat voleneni ullam corporis suscipit labasic ut aliquidea commodi consequatur. Aquis autem vel eum iure reprehenderit, muytasas dresasaser. Esse, quam nihil molestiae consequatur, vel illum. Dastqui dolorem ipsumquia dolsitmet conse tequam eius. Asmodi tempora incid. Dent ut labore t dolore magnam. Naliquam quae.</p>
-                              <p>Rat voleneni ullam corporis suscipit labasic ut aliquidea commodi consequatur. Aquis autem vel eum iure reprehenderit. Asas dresasaser. Esse, quam nihil molestiae consequatur, vel illum. Dastqui dolorem ipsumquia dolsitmet conse tequam eius. Asmodi tempora incid. Dent ut labore t dolore magnam. Naliquam quae. Rat voleneni ullam corporis suscipit labasic ut aliquidea commodi consequatur. Aquis autem vel eum iure reprehenderit, muytasas dresasaser. Esse, quam nihil molestiae consequatur, vel illum. Dastqui dolorem ipsumquia dolsitmet conse tequam eius. Asmodi tempo. Asas dresasaser. Esse, quam nihil molestiae consequatur, vel illum. Dastqui dolorem ipsumquia dolsitmet conse tequam eius. Asmodi tempora incid. Dent ut labore t dolore magnam. Naliquam quae. Rat voleneni ullam corporis suscipit labasic ut aliquidea</p>
-                            </div>
-                          </div>
-                        </div><a class="close-modal-content-box" href="#" data-dismiss="modal">x</a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="tab-pane fade" id="tabs-1-4">
-                <div class="content-box hide-on-modal">
-                  <div class="row row-30 justify-content-center align-items-center">
-                    <div class="col-12 col-md-7">
-                      <!--RD Mailform-->
-                      <form class="rd-mailform text-left" data-form-output="form-output-global" data-form-type="contact" method="post" action="bat/rd-mailform.php">
-                        <div class="row row-14 gutters-14">
-                          <div class="col-sm-6">
-                            <div class="form-wrap">
-                              <label class="form-label" for="contact-name">Name</label>
-                              <input class="form-input" id="contact-name" type="text" name="name" data-constraints="@Required">
-                            </div>
-                          </div>
-                          <div class="col-sm-6">
-                            <div class="form-wrap">
-                              <label class="form-label" for="contact-phone">Phone</label>
-                              <input class="form-input" id="contact-phone" type="text" name="phone" data-constraints="@Required @PhoneNumber">
-                            </div>
-                          </div>
-                          <div class="col-12">
-                            <div class="form-wrap">
-                              <label class="form-label" for="contact-message">Message</label>
-                              <textarea class="form-input" id="contact-message" name="message" data-constraints="@Required"></textarea>
-                            </div>
-                          </div>
-                          <div class="col-sm-6">
-                            <div class="form-wrap">
-                              <label class="form-label" for="contact-email">E-Mail</label>
-                              <input class="form-input" id="contact-email" type="email" name="email" data-constraints="@Required @Email">
-                            </div>
-                          </div>
-                          <div class="col-sm-6 align-self-end">
-                            <div class="form-button">
-                              <button class="button button-lg button-block button-primary" type="submit">Send</button>
-                            </div>
-                          </div>
-                        </div>
-                      </form>
-                    </div>
-                    <div class="col-12 col-md-4">
-                      <h3>Contact Info</h3>
-                      <address class="subtitle">Sumy,<br> Ukraine.</address>
-                      <ul class="contact-info">
-                        <li><span>Freephone:</span><a href="tel:#">+380 66 789 0756</a></li>
-                        <li><span>Telephone:</span><a href="tel:#">+380 96 282 2860</a></li>
-                        <li><span>E-mail:</span><a href="mailto:#">ck.ig.ba@gmail.com</a></li>
-                      </ul>
-                    </div>
-                  </div><a class="close-content-box" href="#">x</a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <!-- Page Footer-->
-      <footer class="section footer-classic context-dark novi-background">
-        <div class="container">
-          <div class="footer-group">
-            <ul class="list-inline list-inline-xs">
-              <li><a class="novi-icon icon-xxs fa-facebook icon" href="#"></a></li>
-              <li><a class="novi-icon icon-xxs fa-twitter icon" href="#"></a></li>
-              <li><a class="novi-icon icon-xxs fa-google-plus icon" href="#"></a></li>
-              <li><a class="novi-icon icon-xxs fa-vimeo icon" href="#"></a></li>
-              <li><a class="novi-icon icon-xxs fa-youtube icon" href="#"></a></li>
-              <li><a class="novi-icon icon-xxs fa-pinterest-p icon" href="#"></a></li>
-            </ul>
-            <!-- Rights-->
-            <p class="rights"><span>&copy;&nbsp;</span><span class="copyright-year"></span><span>&nbsp;</span><span>.&nbsp;</span><a href="#" data-toggle="modal" data-target="#privacy">Privacy Policy</a>. Design&nbsp;by&nbsp;<a href="https://www.templatemonster.com/">Templatemonster</a></p>
-          </div>
-        </div>
-        <!-- Coded by JeremyLuis-->
-      </footer>
+    </section>
 
-      <div class="modal modal-centered slideUp" id="privacy" tabindex="-1" role="dialog" aria-hidden="true">
-        <div class="modal-dialog" role="document">
-          <div class="modal-content">
-            <div class="content-box">
-              <div class="content-box-inner">
-                <div class="row">
-                  <div class="col-12">
-                    <h3>Privacy Policy</h3>
-                    <p>Dastqui dolorem ipsumquia dolsitmet conse tequam eius. Asmodi tempora incid. Dent ut labore t dolore magnam. Naliquam quae. Rat voleneni ullam corporis suscipit labasic ut aliquidea commodi consequatur. Aquis autem vel eum iure reprehenderit, muytasas dresasaser. Esse, quam nihil molestiae consequatur, vel illum. Dastqui dolorem ipsumquia dolsitmet conse tequam eius. Asmodi tempora incid. Dent ut labore t dolore magnam. Naliquam quae.</p>
-                    <p>Rat voleneni ullam corporis suscipit labasic ut aliquidea commodi consequatur. Aquis autem vel eum iure reprehenderit. Asas dresasaser. Esse, quam nihil molestiae consequatur, vel illum. Dastqui dolorem ipsumquia dolsitmet conse tequam eius. Asmodi tempora incid. Dent ut labore t dolore magnam. Naliquam quae. Rat voleneni ullam corporis suscipit labasic ut aliquidea commodi consequatur. Aquis autem vel eum iure reprehenderit, muytasas dresasaser. Esse, quam nihil molestiae consequatur, vel illum. Dastqui dolorem ipsumquia dolsitmet conse tequam eius. Asmodi tempo. Asas dresasaser. Esse, quam nihil molestiae consequatur, vel illum. Dastqui dolorem ipsumquia dolsitmet conse tequam eius. Asmodi tempora incid. Dent ut labore t dolore magnam. Naliquam quae. Rat voleneni ullam corporis suscipit labasic ut aliquidea</p>
-                  </div>
-                </div>
-              </div><a class="close-modal-content-box" href="#" data-dismiss="modal">x</a>
+    <!-- Portfolio Section -->
+    <section class="section" id="portfolio">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker" data-i18n="portfolio.kicker">02 / SELECTED WORK</p>
+            <h2 class="section-title" data-i18n="portfolio.title">Featured Engineering &amp; Software Projects</h2>
+            <p class="section-subtitle" data-i18n="portfolio.subtitle">
+              Real production scripts, generators, and business platforms built to solve concrete engineering and workflow bottlenecks.
+            </p>
+          </div>
+
+          <div class="filter-bar" id="portfolio-filters" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">
+              <span data-i18n="portfolio.filterAll">All</span>
+              <span class="filter-count" id="count-all">7</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="cad" role="tab" aria-selected="false">
+              <span data-i18n="portfolio.filterCad">CAD &amp; AutoLISP</span>
+              <span class="filter-count" id="count-cad">3</span>
+            </button>
+            <button type="button" class="filter-btn" data-filter="software" role="tab" aria-selected="false">
+              <span data-i18n="portfolio.filterSoftware">Software &amp; Web</span>
+              <span class="filter-count" id="count-software">4</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Tech Stack & Experience Section -->
+    <section class="section section-alt" id="stack">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker" data-i18n="stack.kicker">03 / CAPABILITIES</p>
+            <h2 class="section-title" data-i18n="stack.title">Tech Stack &amp; Experience</h2>
+          </div>
+        </div>
+
+        <div class="stack-layout">
+          <div class="stack-groups">
+            <div class="stack-card">
+              <h3 data-i18n="stack.g1">CAD &amp; Technical Drafting</h3>
+              <div class="tech-tags">
+                <span class="tech-tag">AutoCAD 2021–2026</span>
+                <span class="tech-tag">AutoLISP</span>
+                <span class="tech-tag">Visual LISP</span>
+                <span class="tech-tag">DCL Dialogs</span>
+                <span class="tech-tag">DWG / DXF</span>
+                <span class="tech-tag">PDF-to-DWG</span>
+                <span class="tech-tag">KOMPAS-3D</span>
+                <span class="tech-tag">Excel COM BOM</span>
+              </div>
+            </div>
+
+            <div class="stack-card">
+              <h3 data-i18n="stack.g2">Automation &amp; Desktop</h3>
+              <div class="tech-tags">
+                <span class="tech-tag">Python 3</span>
+                <span class="tech-tag">PyQt6</span>
+                <span class="tech-tag">C# / .NET</span>
+                <span class="tech-tag">PowerShell</span>
+                <span class="tech-tag">Batch CLI</span>
+                <span class="tech-tag">PyInstaller</span>
+                <span class="tech-tag">Windows Tray / API</span>
+              </div>
+            </div>
+
+            <div class="stack-card">
+              <h3 data-i18n="stack.g3">Web &amp; Backend</h3>
+              <div class="tech-tags">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">Vanilla JS (ES6+)</span>
+                <span class="tech-tag">FastAPI</span>
+                <span class="tech-tag">PHP 8.1+ (MVC)</span>
+                <span class="tech-tag">REST API</span>
+                <span class="tech-tag">Jinja2</span>
+              </div>
+            </div>
+
+            <div class="stack-card">
+              <h3 data-i18n="stack.g4">Data, DevOps &amp; 3D</h3>
+              <div class="tech-tags">
+                <span class="tech-tag">MySQL / MariaDB</span>
+                <span class="tech-tag">SQLite</span>
+                <span class="tech-tag">Docker</span>
+                <span class="tech-tag">Nginx</span>
+                <span class="tech-tag">Git / GitHub</span>
+                <span class="tech-tag">3D Visualization</span>
+                <span class="tech-tag">Hard Surface Modeling</span>
+              </div>
             </div>
           </div>
+
+          <aside class="experience-card">
+            <h3 data-i18n="stack.expTitle">Engineering Mindset, Clean Code</h3>
+            <p data-i18n="stack.expP1">
+              With 5+ years in CAD drafting and technical documentation, I understand real drawing standards, layer hygiene, and engineering tolerances — not just software syntax.
+            </p>
+            <p data-i18n="stack.expP2">
+              That combination allows me to bridge CAD and software directly: building scripts, DXF generators, and internal platforms like UnityKit that engineers actually enjoy using.
+            </p>
+            <div class="exp-metrics">
+              <div class="exp-metric">
+                <strong>5+</strong>
+                <span data-i18n="stack.m1">Years in CAD</span>
+              </div>
+              <div class="exp-metric">
+                <strong>100%</strong>
+                <span data-i18n="stack.m2">Custom-Built Tools</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3D & Visualization Archive Section (Adapted Old Portfolio Projects) -->
+    <section class="section" id="archive">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker" data-i18n="archive.kicker">04 / ARCHIVE</p>
+            <h2 class="section-title" data-i18n="archive.title">Earlier 3D &amp; Visualization Works</h2>
+            <p class="section-subtitle" data-i18n="archive.subtitle">
+              Selected renders, hard-surface models, isometric scenes, and interactive Sketchfab models from my previous portfolio.
+            </p>
+          </div>
+        </div>
+
+        <div class="archive-tabs" id="archive-tabs" role="tablist" aria-label="Archive categories">
+          <button type="button" class="filter-btn is-active" data-archive="visualization" role="tab" aria-selected="true">
+            <span data-i18n="archive.tabVis">Visualization</span>
+            <span class="filter-count">9</span>
+          </button>
+          <button type="button" class="filter-btn" data-archive="hardsurface" role="tab" aria-selected="false">
+            <span data-i18n="archive.tabHs">Hard Surface</span>
+            <span class="filter-count">10</span>
+          </button>
+          <button type="button" class="filter-btn" data-archive="isometric" role="tab" aria-selected="false">
+            <span data-i18n="archive.tabIso">Isometric</span>
+            <span class="filter-count">8</span>
+          </button>
+          <button type="button" class="filter-btn" data-archive="practice" role="tab" aria-selected="false">
+            <span data-i18n="archive.tabPractice">Practice</span>
+            <span class="filter-count">9</span>
+          </button>
+          <button type="button" class="filter-btn" data-archive="sketchfab" role="tab" aria-selected="false">
+            <span>Sketchfab 3D</span>
+            <span class="filter-count">6</span>
+          </button>
+        </div>
+
+        <div id="archive-container"></div>
+      </div>
+    </section>
+
+    <!-- Contact / CTA Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="cta-box">
+          <div>
+            <p class="section-kicker" data-i18n="contact.kicker">05 / GET IN TOUCH</p>
+            <h2 data-i18n="contact.title">Need CAD Automation, Drafting, or a Custom Tool?</h2>
+            <p data-i18n="contact.desc">
+              Send your PDF/sketch, AutoCAD workflow bottleneck, or software specification. I respond quickly with a clear scope, timeline, and fixed estimate.
+            </p>
+          </div>
+
+          <div class="cta-links">
+            <a
+              class="btn btn-primary"
+              href="https://www.fiverr.com/igor_skorokhod"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span data-i18n="contact.fiverrProfile">Message Me on Fiverr</span>
+              <span>&rarr;</span>
+            </a>
+            <a
+              class="btn btn-secondary"
+              href="http://www.fiverr.com/s/1EKmBVe"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span data-i18n="contact.fiverrGig">Order Featured Fiverr Gig</span>
+              <span>&rarr;</span>
+            </a>
+            <a
+              class="btn btn-ghost"
+              href="https://github.com/p-hoenix"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span data-i18n="contact.github">Explore GitHub (p-hoenix)</span>
+              <span>&rarr;</span>
+            </a>
+            <a
+              class="btn btn-ghost"
+              href="https://t.me/Black_phoenix_1"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span data-i18n="contact.telegram">Telegram (@Black_phoenix_1)</span>
+              <span>&rarr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="footer-year">2026</span> Igor Skorokhod · <span data-i18n="footer.rights">CAD Automation &amp; Software Engineering</span></span>
+      <div class="footer-links">
+        <a href="https://www.fiverr.com/igor_skorokhod" target="_blank" rel="noopener noreferrer">Fiverr</a>
+        <a href="https://github.com/p-hoenix" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://t.me/Black_phoenix_1" target="_blank" rel="noopener noreferrer">Telegram</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div class="modal-backdrop" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="project-cat" id="modal-cat"></span>
+          <h3 class="project-title" id="modal-title" style="margin-top: 10px;"></h3>
+        </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">&times;</button>
+      </div>
+
+      <div class="modal-section">
+        <h4 data-i18n="modal.problem">Challenge</h4>
+        <p id="modal-problem"></p>
+      </div>
+
+      <div class="modal-section">
+        <h4 data-i18n="modal.solution">Engineering Solution</h4>
+        <p id="modal-solution"></p>
+      </div>
+
+      <div class="modal-section">
+        <h4 data-i18n="modal.result">Result &amp; Impact</h4>
+        <p id="modal-result"></p>
+      </div>
+
+      <div class="modal-section">
+        <h4 data-i18n="modal.stack">Tech Stack</h4>
+        <div class="tech-tags" id="modal-stack"></div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-ghost btn-sm" id="modal-close-btn" data-i18n="modal.close">Close</button>
+        <a
+          class="btn btn-primary btn-sm"
+          href="https://www.fiverr.com/igor_skorokhod"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-i18n="modal.discuss"
+        >Discuss a Similar Project on Fiverr</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Archive Lightbox Modal -->
+  <div class="modal-backdrop" id="lightbox-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image preview">
+    <div class="lightbox-dialog">
+      <div class="lightbox-media" id="lightbox-media"></div>
+      <div class="lightbox-bar">
+        <span id="lightbox-caption" class="project-code"></span>
+        <div class="lightbox-nav">
+          <button type="button" class="btn btn-ghost btn-sm" id="lightbox-prev">&larr;</button>
+          <button type="button" class="btn btn-ghost btn-sm" id="lightbox-next">&rarr;</button>
+          <button type="button" class="btn btn-secondary btn-sm" id="lightbox-close" data-i18n="modal.close">Close</button>
         </div>
       </div>
     </div>
-    <!-- Global Mailform Output-->
-    <div class="snackbars" id="form-output-global"></div>
-    <!-- Javascript-->
-    <script src="js/core.min.js"></script>
-    <script src="js/script.js"></script>
-    <!-- coded by ragnar-->
-  </body>
+  </div>
+
+  <script src="script.js"></script>
+</body>
 </html>
